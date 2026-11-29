@@ -1,0 +1,7 @@
+#!name = 虚拟定位锁定
+#!desc = 屏蔽Apple定位服务，辅助WLOC和Reloc长时间锁定定位
+#!author = Custom
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
